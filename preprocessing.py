@@ -1,6 +1,25 @@
+
 import re
+import nltk
+
 from nltk.corpus import stopwords
 from nltk.tokenize import word_tokenize
+
+
+# Download required NLTK resources if they are missing
+nltk_resources = {
+    "tokenizers/punkt": "punkt",
+    "tokenizers/punkt_tab": "punkt_tab",
+    "corpora/stopwords": "stopwords"
+}
+
+for resource_path, resource_name in nltk_resources.items():
+
+    try:
+        nltk.data.find(resource_path)
+
+    except LookupError:
+        nltk.download(resource_name, quiet=True)
 
 
 def preprocess_text(text):
