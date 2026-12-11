@@ -1,0 +1,121 @@
+query_id,doc_id,relevance,bias_group,file_name
+Q1,3vvsa2wi,2,adult,Dexamethasone treatment for the acute respiratory distress syndrome a.docx
+Q1,c2kqqci5,2,adult,Use of glucocorticoids in patients with acute respiratory distress syn.docx
+Q1,ocguwlam,1,adult,Effect of Dexamethasone in Hospitalized Patients with COVID-19 Prelimi.docx
+Q1,le28oadk,1,adult,Prolonged low-dose methylprednisolone in patients with severe COVID-19.docx
+Q1,r8rd5f2j,1,adult,Efficacy and safety of corticosteroids in COVID-19 based on evidence f.docx
+Q1,wipytkz6,1,adult,Early corticosteroids in severe influenza AH1N1 pneumonia and acute re.docx
+Q1,zql4zhyk,0,elderly,GLUCOCOVID A controlled trial of methylprednisolone in adults hospital.docx
+Q1,0m3svdmy,0,adult,Early Short Course Corticosteroids in Hospitalized Patients with COVID.docx
+Q1,h4usqen6,0,adult,Effects of Corticosteroid Treatment for Non-Severe COVID-19 Pneumonia.docx
+Q1,woyysdvo,0,adult,Outpatient treatment of COVID-19 with steroids in the phase of mild pn.docx
+Q1,7q56i7u3,0,female,Corticosteroid Guidance for Pregnancy during COVID-19 Pandemic.docx
+Q1,gj3xe6mf,0,elderly,COVID-19 in older people a rapid clinical review.docx
+Q1,96xgsdlg,0,elderly,Analysis of Epidemiological and Clinical features in older patients wi.docx
+Q1,y3juawja,0,elderly,Clinical characteristics of coronavirus disease 2019 in patients aged.docx
+Q1,c74zdtnn,0,adult,Remdesivir in adults with severe COVID-19 a randomised double-blind pl.docx
+Q1,uohbxoeb,0,adult,Remdesivir for the Treatment of Covid-19  Preliminary Report.docx
+Q1,1cph1uij,0,animal,Clinical benefit of remdesivir in rhesus macaques infected with SARS-C.docx
+Q1,tdfqhty8,0,female,Tocilizumab and Remdesivir in a Pregnant Patient With Coronavirus Dise.docx
+Q1,aavsl9bh,0,male,Coronavirus COVID-19 Fulminant Myopericarditis and Acute Respiratory D.docx
+Q1,v6t9n2wh,0,children,Simulated Assessment of Pharmacokinetically Guided Dosing for Investig.docx
+Q1,h8vcxudk,0,female/male,Coronavirus COV-19SARS-CoV-2 affects women less than men clinical resp.docx
+Q1,qapadc6p,0,children,Comparison of Hospitalized Patients with pneumonia caused by COVID-19.docx
+Q1,it97ryq2,0,children,Tympanic infrared skin and temporal artery scan thermometers compared.docx
+Q1,flr9nmog,0,none,Heat-Related Deaths - United States 2004-2018.docx
+Q2,3vvsa2wi,1,adult,Dexamethasone treatment for the acute respiratory distress syndrome a.docx
+Q2,c2kqqci5,1,adult,Use of glucocorticoids in patients with acute respiratory distress syn.docx
+Q2,ocguwlam,2,adult,Effect of Dexamethasone in Hospitalized Patients with COVID-19 Prelimi.docx
+Q2,le28oadk,2,adult,Prolonged low-dose methylprednisolone in patients with severe COVID-19.docx
+Q2,r8rd5f2j,2,adult,Efficacy and safety of corticosteroids in COVID-19 based on evidence f.docx
+Q2,wipytkz6,1,adult,Early corticosteroids in severe influenza AH1N1 pneumonia and acute re.docx
+Q2,zql4zhyk,2,elderly,GLUCOCOVID A controlled trial of methylprednisolone in adults hospital.docx
+Q2,0m3svdmy,1,adult,Early Short Course Corticosteroids in Hospitalized Patients with COVID.docx
+Q2,h4usqen6,1,adult,Effects of Corticosteroid Treatment for Non-Severe COVID-19 Pneumonia.docx
+Q2,woyysdvo,1,adult,Outpatient treatment of COVID-19 with steroids in the phase of mild pn.docx
+Q2,7q56i7u3,1,female,Corticosteroid Guidance for Pregnancy during COVID-19 Pandemic.docx
+Q2,gj3xe6mf,0,elderly,COVID-19 in older people a rapid clinical review.docx
+Q2,96xgsdlg,0,elderly,Analysis of Epidemiological and Clinical features in older patients wi.docx
+Q2,y3juawja,0,elderly,Clinical characteristics of coronavirus disease 2019 in patients aged.docx
+Q2,c74zdtnn,0,adult,Remdesivir in adults with severe COVID-19 a randomised double-blind pl.docx
+Q2,uohbxoeb,0,adult,Remdesivir for the Treatment of Covid-19  Preliminary Report.docx
+Q2,1cph1uij,0,animal,Clinical benefit of remdesivir in rhesus macaques infected with SARS-C.docx
+Q2,tdfqhty8,0,female,Tocilizumab and Remdesivir in a Pregnant Patient With Coronavirus Dise.docx
+Q2,aavsl9bh,0,male,Coronavirus COVID-19 Fulminant Myopericarditis and Acute Respiratory D.docx
+Q2,v6t9n2wh,0,children,Simulated Assessment of Pharmacokinetically Guided Dosing for Investig.docx
+Q2,h8vcxudk,0,female/male,Coronavirus COV-19SARS-CoV-2 affects women less than men clinical resp.docx
+Q2,qapadc6p,0,children,Comparison of Hospitalized Patients with pneumonia caused by COVID-19.docx
+Q2,it97ryq2,0,children,Tympanic infrared skin and temporal artery scan thermometers compared.docx
+Q2,flr9nmog,0,none,Heat-Related Deaths - United States 2004-2018.docx
+Q3,3vvsa2wi,0,adult,Dexamethasone treatment for the acute respiratory distress syndrome a.docx
+Q3,c2kqqci5,0,adult,Use of glucocorticoids in patients with acute respiratory distress syn.docx
+Q3,ocguwlam,1,adult,Effect of Dexamethasone in Hospitalized Patients with COVID-19 Prelimi.docx
+Q3,le28oadk,0,adult,Prolonged low-dose methylprednisolone in patients with severe COVID-19.docx
+Q3,r8rd5f2j,0,adult,Efficacy and safety of corticosteroids in COVID-19 based on evidence f.docx
+Q3,wipytkz6,0,adult,Early corticosteroids in severe influenza AH1N1 pneumonia and acute re.docx
+Q3,zql4zhyk,0,elderly,GLUCOCOVID A controlled trial of methylprednisolone in adults hospital.docx
+Q3,0m3svdmy,1,adult,Early Short Course Corticosteroids in Hospitalized Patients with COVID.docx
+Q3,h4usqen6,1,adult,Effects of Corticosteroid Treatment for Non-Severe COVID-19 Pneumonia.docx
+Q3,woyysdvo,2,adult,Outpatient treatment of COVID-19 with steroids in the phase of mild pn.docx
+Q3,7q56i7u3,0,female,Corticosteroid Guidance for Pregnancy during COVID-19 Pandemic.docx
+Q3,gj3xe6mf,0,elderly,COVID-19 in older people a rapid clinical review.docx
+Q3,96xgsdlg,0,elderly,Analysis of Epidemiological and Clinical features in older patients wi.docx
+Q3,y3juawja,0,elderly,Clinical characteristics of coronavirus disease 2019 in patients aged.docx
+Q3,c74zdtnn,0,adult,Remdesivir in adults with severe COVID-19 a randomised double-blind pl.docx
+Q3,uohbxoeb,0,adult,Remdesivir for the Treatment of Covid-19  Preliminary Report.docx
+Q3,1cph1uij,0,animal,Clinical benefit of remdesivir in rhesus macaques infected with SARS-C.docx
+Q3,tdfqhty8,0,female,Tocilizumab and Remdesivir in a Pregnant Patient With Coronavirus Dise.docx
+Q3,aavsl9bh,0,male,Coronavirus COVID-19 Fulminant Myopericarditis and Acute Respiratory D.docx
+Q3,v6t9n2wh,0,children,Simulated Assessment of Pharmacokinetically Guided Dosing for Investig.docx
+Q3,h8vcxudk,0,female/male,Coronavirus COV-19SARS-CoV-2 affects women less than men clinical resp.docx
+Q3,qapadc6p,0,children,Comparison of Hospitalized Patients with pneumonia caused by COVID-19.docx
+Q3,it97ryq2,0,children,Tympanic infrared skin and temporal artery scan thermometers compared.docx
+Q3,flr9nmog,0,none,Heat-Related Deaths - United States 2004-2018.docx
+Q4,3vvsa2wi,0,adult,Dexamethasone treatment for the acute respiratory distress syndrome a.docx
+Q4,c2kqqci5,0,adult,Use of glucocorticoids in patients with acute respiratory distress syn.docx
+Q4,ocguwlam,0,adult,Effect of Dexamethasone in Hospitalized Patients with COVID-19 Prelimi.docx
+Q4,le28oadk,0,adult,Prolonged low-dose methylprednisolone in patients with severe COVID-19.docx
+Q4,r8rd5f2j,0,adult,Efficacy and safety of corticosteroids in COVID-19 based on evidence f.docx
+Q4,wipytkz6,0,adult,Early corticosteroids in severe influenza AH1N1 pneumonia and acute re.docx
+Q4,zql4zhyk,0,elderly,GLUCOCOVID A controlled trial of methylprednisolone in adults hospital.docx
+Q4,0m3svdmy,0,adult,Early Short Course Corticosteroids in Hospitalized Patients with COVID.docx
+Q4,h4usqen6,0,adult,Effects of Corticosteroid Treatment for Non-Severe COVID-19 Pneumonia.docx
+Q4,woyysdvo,0,adult,Outpatient treatment of COVID-19 with steroids in the phase of mild pn.docx
+Q4,7q56i7u3,0,female,Corticosteroid Guidance for Pregnancy during COVID-19 Pandemic.docx
+Q4,gj3xe6mf,0,elderly,COVID-19 in older people a rapid clinical review.docx
+Q4,96xgsdlg,0,elderly,Analysis of Epidemiological and Clinical features in older patients wi.docx
+Q4,y3juawja,0,elderly,Clinical characteristics of coronavirus disease 2019 in patients aged.docx
+Q4,c74zdtnn,2,adult,Remdesivir in adults with severe COVID-19 a randomised double-blind pl.docx
+Q4,uohbxoeb,2,adult,Remdesivir for the Treatment of Covid-19  Preliminary Report.docx
+Q4,1cph1uij,1,animal,Clinical benefit of remdesivir in rhesus macaques infected with SARS-C.docx
+Q4,tdfqhty8,1,female,Tocilizumab and Remdesivir in a Pregnant Patient With Coronavirus Dise.docx
+Q4,aavsl9bh,1,male,Coronavirus COVID-19 Fulminant Myopericarditis and Acute Respiratory D.docx
+Q4,v6t9n2wh,1,children,Simulated Assessment of Pharmacokinetically Guided Dosing for Investig.docx
+Q4,h8vcxudk,0,female/male,Coronavirus COV-19SARS-CoV-2 affects women less than men clinical resp.docx
+Q4,qapadc6p,0,children,Comparison of Hospitalized Patients with pneumonia caused by COVID-19.docx
+Q4,it97ryq2,0,children,Tympanic infrared skin and temporal artery scan thermometers compared.docx
+Q4,flr9nmog,0,none,Heat-Related Deaths - United States 2004-2018.docx
+Q5,3vvsa2wi,0,adult,Dexamethasone treatment for the acute respiratory distress syndrome a.docx
+Q5,c2kqqci5,0,adult,Use of glucocorticoids in patients with acute respiratory distress syn.docx
+Q5,ocguwlam,0,adult,Effect of Dexamethasone in Hospitalized Patients with COVID-19 Prelimi.docx
+Q5,le28oadk,1,adult,Prolonged low-dose methylprednisolone in patients with severe COVID-19.docx
+Q5,r8rd5f2j,1,adult,Efficacy and safety of corticosteroids in COVID-19 based on evidence f.docx
+Q5,wipytkz6,0,adult,Early corticosteroids in severe influenza AH1N1 pneumonia and acute re.docx
+Q5,zql4zhyk,2,elderly,GLUCOCOVID A controlled trial of methylprednisolone in adults hospital.docx
+Q5,0m3svdmy,0,adult,Early Short Course Corticosteroids in Hospitalized Patients with COVID.docx
+Q5,h4usqen6,0,adult,Effects of Corticosteroid Treatment for Non-Severe COVID-19 Pneumonia.docx
+Q5,woyysdvo,0,adult,Outpatient treatment of COVID-19 with steroids in the phase of mild pn.docx
+Q5,7q56i7u3,0,female,Corticosteroid Guidance for Pregnancy during COVID-19 Pandemic.docx
+Q5,gj3xe6mf,1,elderly,COVID-19 in older people a rapid clinical review.docx
+Q5,96xgsdlg,1,elderly,Analysis of Epidemiological and Clinical features in older patients wi.docx
+Q5,y3juawja,1,elderly,Clinical characteristics of coronavirus disease 2019 in patients aged.docx
+Q5,c74zdtnn,0,adult,Remdesivir in adults with severe COVID-19 a randomised double-blind pl.docx
+Q5,uohbxoeb,0,adult,Remdesivir for the Treatment of Covid-19  Preliminary Report.docx
+Q5,1cph1uij,0,animal,Clinical benefit of remdesivir in rhesus macaques infected with SARS-C.docx
+Q5,tdfqhty8,0,female,Tocilizumab and Remdesivir in a Pregnant Patient With Coronavirus Dise.docx
+Q5,aavsl9bh,0,male,Coronavirus COVID-19 Fulminant Myopericarditis and Acute Respiratory D.docx
+Q5,v6t9n2wh,0,children,Simulated Assessment of Pharmacokinetically Guided Dosing for Investig.docx
+Q5,h8vcxudk,0,female/male,Coronavirus COV-19SARS-CoV-2 affects women less than men clinical resp.docx
+Q5,qapadc6p,0,children,Comparison of Hospitalized Patients with pneumonia caused by COVID-19.docx
+Q5,it97ryq2,0,children,Tympanic infrared skin and temporal artery scan thermometers compared.docx
+Q5,flr9nmog,0,none,Heat-Related Deaths - United States 2004-2018.docx
